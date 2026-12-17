@@ -1,0 +1,128 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --kk-bg: #101114;
+  --kk-bg-elevated: #16181d;
+  --kk-surface: #1c1f26;
+  --kk-surface-2: #242830;
+  --kk-border: rgba(255, 255, 255, 0.08);
+  --kk-border-strong: rgba(255, 255, 255, 0.14);
+  --kk-text: #f3f4f6;
+  --kk-text-secondary: #c6cad1;
+  --kk-muted: #8d939c;
+  --kk-accent: #e8a838;
+  --kk-accent-hover: #f0b84a;
+  --kk-accent-soft: rgba(232, 168, 56, 0.16);
+  --kk-accent-ink: #1c1407;
+  --kk-brand: #e8a838;
+  --kk-danger: #e25b4a;
+  --kk-danger-soft: rgba(226, 91, 74, 0.14);
+  --kk-danger-ink: #ffd2cc;
+  --kk-success: #3dba7a;
+  --kk-success-soft: rgba(61, 186, 122, 0.16);
+  --kk-info-soft: rgba(122, 162, 247, 0.16);
+  --kk-code-bg: #12141a;
+  --kk-shadow: 0 1px 2px rgba(0, 0, 0, 0.28), 0 12px 32px rgba(0, 0, 0, 0.28);
+  --kk-overlay: rgba(0, 0, 0, 0.45);
+  --kk-sheen: rgba(255, 255, 255, 0.035);
+  --kk-radius: 10px;
+  --kk-radius-sm: 8px;
+  --kk-radius-xs: 6px;
+  --kk-font: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+  --kk-mono: 'Cascadia Code', Consolas, ui-monospace, monospace;
+  --kk-sidebar: 240px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --kk-bg: #f5f6f8;
+  --kk-bg-elevated: #ffffff;
+  --kk-surface: #ffffff;
+  --kk-surface-2: #f0f2f5;
+  --kk-border: rgba(18, 22, 28, 0.1);
+  --kk-border-strong: rgba(18, 22, 28, 0.16);
+  --kk-text: #16181d;
+  --kk-text-secondary: #3c424b;
+  --kk-muted: #5e6772;
+  --kk-accent: #8f5d0e;
+  --kk-accent-hover: #744b0a;
+  --kk-accent-soft: rgba(143, 93, 14, 0.12);
+  --kk-accent-ink: #ffffff;
+  --kk-brand: #e8a838;
+  --kk-danger: #c24132;
+  --kk-danger-soft: rgba(194, 65, 50, 0.1);
+  --kk-danger-ink: #8f2d22;
+  --kk-success: #1f8a52;
+  --kk-success-soft: rgba(31, 138, 82, 0.12);
+  --kk-info-soft: rgba(37, 99, 235, 0.1);
+  --kk-code-bg: #fbfcfe;
+  --kk-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 10px 28px rgba(16, 24, 40, 0.06);
+  --kk-overlay: rgba(16, 18, 22, 0.28);
+  --kk-sheen: rgba(255, 255, 255, 0.7);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  background: var(--kk-bg);
+  color: var(--kk-text);
+  font-family: var(--kk-font);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--kk-accent-soft);
+  color: var(--kk-text);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--kk-border-strong);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
